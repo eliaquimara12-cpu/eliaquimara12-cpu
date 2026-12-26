@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Estudante+de+Desenvolvimento+de+Sistemas;Java+%7C+JavaScript+%7C+MySQL;Explorando+Ciberseguran%C3%A7a+%F0%9F%94%90;Construindo+projetos+reais+%F0%9F%9A%80" alt="Apresentação animada" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Estudante+de+Desenvolvimento+de+Sistemas;Java+%7C+JavaScript+%7C+Python+%7C+MySQL;Explorando+Ciberseguran%C3%A7a+%F0%9F%94%90;Construindo+projetos+reais+%F0%9F%9A%80" alt="Apresentação animada" />
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 ```java
 public class Eliaquim {
     String formacao = "Estudante de Desenvolvimento de Sistemas";
-    String[] stack = {"Java", "JavaScript", "HTML", "CSS", "MySQL"};
+    String[] stack = {"Java", "JavaScript", "Python", "HTML", "CSS", "MySQL"};
     String[] estudando = {"Desenvolvimento Web", "Engenharia de Software", "Cibersegurança"};
     String objetivo = "Ser um desenvolvedor sólido, com um portfólio profissional forte";
 }
@@ -29,7 +29,7 @@ public class Eliaquim {
 ## 🛠️ Tecnologias & Ferramentas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,html,css,mysql,git,github,vscode&theme=dark" alt="Java, JavaScript, HTML, CSS, MySQL, Git, GitHub e VS Code" />
+  <img src="https://skillicons.dev/icons?i=java,js,python,html,css,mysql,git,github,vscode&theme=dark" alt="Java, JavaScript, Python, HTML, CSS, MySQL, Git, GitHub e VS Code" />
 </p>
 
 ## 🚀 Projetos em Destaque
@@ -69,30 +69,3 @@ public class Eliaquim {
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=120&section=footer" alt="Rodapé" />
 </p>
-name: Gerar cobrinha
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches: [main]
-
-permissions:
-  contents: write
-
-jobs:
-  snake:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: dist/snake.svg?palette=github-dark
-
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
