@@ -1,83 +1,59 @@
-<!-- Banner Minimalista -->
+<!-- Cabeçalho Animado -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,100:24283b&height=160&section=header&text=Eliaquim&fontSize=46&fontColor=7aa2f7&animation=fadeIn&fontAlignY=42&desc=Estudante%20de%20Desenvolvimento%20de%20Sistemas%20%7C%20Software%20%26%20Cybersecurity&descColor=c0caf5&descAlignY=68&descSize=16" alt="Banner Eliaquim" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=Ol%C3%A1,%20eu%20sou%20Eliaquim!%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20Desenvolvimento%20de%20Sistemas&descAlignY=60&descSize=18" alt="Banner Eliaquim" />
 </p>
 
-<!-- Links de Contato e Perfis (opcional: preencha com seus links) -->
+<!-- Efeito de Máquina de Escrever -->
 <p align="center">
-  <a href="https://github.com/SEU_USUARIO?tab=followers">
-    <img src="https://img.shields.io/github/followers/SEU_USUARIO?label=Seguidores&style=flat-square&color=7aa2f7&labelColor=1a1b27" alt="Seguidores" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Desenvolvedor+em+evolu%C3%A7%C3%A3o+%F0%9F%92%BB;Focado+em+Java%2C+JavaScript+e+MySQL;Explorando+Ciberseguran%C3%A7a+%F0%9F%94%90;Aprendendo+uma+linha+de+c%C3%B3digo+por+vez+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
-  <a href="https://github.com/SEU_USUARIO?tab=repositories&sort=stargazers">
-    <img src="https://img.shields.io/github/stars/SEU_USUARIO?label=Estrelas&style=flat-square&color=bb9af7&labelColor=1a1b27" alt="Estrelas" />
-  </a>
-  <!-- Descomente e preencha quando tiver LinkedIn ou E-mail:
-  <a href="https://linkedin.com/in/SEU_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=1a1b27" alt="LinkedIn" />
-  </a>
-  <a href="mailto:seuemail@exemplo.com">
-    <img src="https://img.shields.io/badge/Email-Contato-9ece6a?style=flat-square&logo=gmail&logoColor=white&labelColor=1a1b27" alt="Email" />
-  </a>
-  -->
 </p>
 
----
-
-### Sobre Mim
-
-Estudante de **Técnico em Desenvolvimento de Sistemas** com foco em engenharia de software, desenvolvimento web e segurança da informação. Dedico meu tempo a construir projetos práticos que consolidam fundamentos de programação, modelagem de bancos de dados e boas práticas de código.
 
 ---
 
-### Tecnologias e Ferramentas
+## 👨‍💻 Sobre Mim
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,js,html,css,mysql,git,github,vscode&theme=dark" alt="Java, JavaScript, HTML, CSS, MySQL, Git, GitHub e VS Code" />
-</p>
+- 🎓 Estudante de **Desenvolvimento de Sistemas**.
+- 💻 Focado em **Desenvolvimento de Software** e construção de projetos práticos.
+- 🔐 Explorando **Cibersegurança** e Segurança da Informação.
+- 🚀 Evoluindo minhas habilidades de programação todos os dias.
+- 📚 Sempre aberto a aprender novas tecnologias e boas práticas.
 
----
-
-### Áreas de Foco e Estudo
-
-- **Desenvolvimento Back-end & Lógica:** Java, programação orientada a objetos e estrutura de dados.
-- **Desenvolvimento Web:** HTML5, CSS3 e JavaScript.
-- **Banco de Dados:** Modelagem relacional e consultas SQL com MySQL.
-- **Segurança da Informação:** Fundamentos de cibersegurança e boas práticas de desenvolvimento seguro.
-
----
-
-### Projetos em Destaque
-
-| Projeto | Descrição | Tecnologias | Link |
-| :--- | :--- | :--- | :--- |
-| *Em desenvolvimento* | Projetos práticos sendo estruturados e documentados. | Java, JS, MySQL | [Repositórios](https://github.com/SEU_USUARIO?tab=repositories) |
-
----
-
-### Estatísticas do GitHub
+## 🛠️ Tecnologias & Ferramentas
 
 <p align="center">
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br&hide_border=true"
-    alt="Estatísticas do GitHub"
-  />
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&theme=tokyonight&layout=compact&custom_title=Principais%20Tecnologias&langs_count=6&hide_border=true"
-    alt="Principais Tecnologias"
-  />
+  <img src="https://skillicons.dev/icons?i=java,js,html,css,mysql,git,github,vscode&theme=dark" alt="Ícones de Java, JavaScript, HTML, CSS, MySQL, Git, GitHub e VS Code" />
 </p>
 
+## 📖 Atualmente Estudando
+
+- **Programação:** Java e JavaScript
+- **Web & Dados:** Desenvolvimento Web e Banco de Dados (MySQL)
+- **Fundamentos:** Engenharia de Software e Cibersegurança
+
+
+## 🔥 Sequência de Contribuições
+
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight&hide_border=true&locale=pt_BR"
-    alt="Sequência de Contribuições"
-  />
+  <img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=github-dark-blue&hide_border=true" alt="Sequência de contribuições" />
 </p>
+
+## 🎯 Objetivos
+
+- Construir projetos reais e bem documentados.
+- Me tornar um desenvolvedor de software sólido.
+- Aprofundar meus conhecimentos em cibersegurança.
+- Montar um portfólio profissional forte.
 
 ---
 
 <p align="center">
-  <sub>Construindo soluções práticas e evoluindo continuamente em software e segurança.</sub>
+  <i>"Construindo, aprendendo e evoluindo uma linha de código por vez."</i>
+</p>
+
+<!-- Rodapé Animado -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=120&section=footer" alt="Rodapé ondulado" />
 </p>
