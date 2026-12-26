@@ -1,93 +1,83 @@
+<!-- Banner Minimalista -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,100:24283b&height=160&section=header&text=Eliaquim&fontSize=46&fontColor=7aa2f7&animation=fadeIn&fontAlignY=42&desc=Estudante%20de%20Desenvolvimento%20de%20Sistemas%20%7C%20Software%20%26%20Cybersecurity&descColor=c0caf5&descAlignY=68&descSize=16" alt="Banner Eliaquim" />
+</p>
 
-# 👨🏻‍💻 Eliaquim
+<!-- Links de Contato e Perfis (opcional: preencha com seus links) -->
+<p align="center">
+  <a href="https://github.com/SEU_USUARIO?tab=followers">
+    <img src="https://img.shields.io/github/followers/SEU_USUARIO?label=Seguidores&style=flat-square&color=7aa2f7&labelColor=1a1b27" alt="Seguidores" />
+  </a>
+  <a href="https://github.com/SEU_USUARIO?tab=repositories&sort=stargazers">
+    <img src="https://img.shields.io/github/stars/SEU_USUARIO?label=Estrelas&style=flat-square&color=bb9af7&labelColor=1a1b27" alt="Estrelas" />
+  </a>
+  <!-- Descomente e preencha quando tiver LinkedIn ou E-mail:
+  <a href="https://linkedin.com/in/SEU_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=1a1b27" alt="LinkedIn" />
+  </a>
+  <a href="mailto:seuemail@exemplo.com">
+    <img src="https://img.shields.io/badge/Email-Contato-9ece6a?style=flat-square&logo=gmail&logoColor=white&labelColor=1a1b27" alt="Email" />
+  </a>
+  -->
+</p>
 
-**`Estudante de Desenvolvimento de Sistemas | Desenvolvedor em formação`**
+---
 
-Olá! Meu nome é Eliaquim. Sou estudante de Técnico em Desenvolvimento de Sistemas, apaixonado por tecnologia, programação e inovação.
+### Sobre Mim
 
-Tenho interesse em desenvolvimento de software, desenvolvimento web e cibersegurança. Atualmente, estou aprimorando minhas habilidades e desenvolvendo projetos práticos para construir meu portfólio.
+Estudante de **Técnico em Desenvolvimento de Sistemas** com foco em engenharia de software, desenvolvimento web e segurança da informação. Dedico meu tempo a construir projetos práticos que consolidam fundamentos de programação, modelagem de bancos de dados e boas práticas de código.
+
+---
+
+### Tecnologias e Ferramentas
 
 <p align="left">
-    <a href="https://github.com/SEU_USUARIO?tab=followers">
-        <img
-            alt="Seguidores"
-            title="Seguidores GitHub"
-            src="https://custom-icon-badges.demolab.com/github/followers/SEU_USUARIO?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-    <a href="https://github.com/SEU_USUARIO?tab=repositories&sort=stargazers">
-        <img
-            alt="Estrelas"
-            title="Estrelas GitHub"
-            src="https://custom-icon-badges.demolab.com/github/stars/SEU_USUARIO?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=Estrelas"
-        />
-    </a>
-    <img
-        alt="Status"
-        title="Status atual"
-        src="https://img.shields.io/badge/Status-Estudando%20e%20Desenvolvendo-brightgreen?style=for-the-badge"
-    />
+  <img src="https://skillicons.dev/icons?i=java,js,html,css,mysql,git,github,vscode&theme=dark" alt="Java, JavaScript, HTML, CSS, MySQL, Git, GitHub e VS Code" />
 </p>
 
 ---
 
-### 🛠️ Linguagens e Tecnologias
+### Áreas de Foco e Estudo
 
-<p align="left">
-    <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" title="Java"/>
-    <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript"/>
-    <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" title="HTML5"/>
-    <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" title="CSS3"/>
-    <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL"/>
-    <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git"/>
-    <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" title="GitHub"/>
-</p>
+- **Desenvolvimento Back-end & Lógica:** Java, programação orientada a objetos e estrutura de dados.
+- **Desenvolvimento Web:** HTML5, CSS3 e JavaScript.
+- **Banco de Dados:** Modelagem relacional e consultas SQL com MySQL.
+- **Segurança da Informação:** Fundamentos de cibersegurança e boas práticas de desenvolvimento seguro.
 
 ---
 
-### 📚 Atualmente estudando
+### Projetos em Destaque
 
-- 💻 Desenvolvimento de Software
-- 🌐 Desenvolvimento Web
-- ☕ Java e JavaScript
-- 🗄️ Banco de Dados e MySQL
-- 🔐 Cybersecurity
-- 🛡️ Segurança da Informação
+| Projeto | Descrição | Tecnologias | Link |
+| :--- | :--- | :--- | :--- |
+| *Em desenvolvimento* | Projetos práticos sendo estruturados e documentados. | Java, JS, MySQL | [Repositórios](https://github.com/SEU_USUARIO?tab=repositories) |
 
 ---
 
-### 🚀 Projetos
-
-Estou trabalhando na construção do meu portfólio, desenvolvendo projetos para colocar em prática meus conhecimentos em programação.
-
----
-
-### 📊 Estatísticas do GitHub
+### Estatísticas do GitHub
 
 <p align="center">
-    <img
-        height="180"
-        src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br"
-        alt="Estatísticas GitHub"
-    />
-    <img
-        height="180"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8"
-        alt="Linguagens mais utilizadas"
-    />
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br&hide_border=true"
+    alt="Estatísticas do GitHub"
+  />
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&theme=tokyonight&layout=compact&custom_title=Principais%20Tecnologias&langs_count=6&hide_border=true"
+    alt="Principais Tecnologias"
+  />
 </p>
 
-### 🔥 Sequência de contribuições
-
 <p align="center">
-    <img
-        src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight&hide_border=true&locale=pt_BR"
-        alt="GitHub Streak"
-    />
+  <img
+    src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight&hide_border=true&locale=pt_BR"
+    alt="Sequência de Contribuições"
+  />
 </p>
 
 ---
 
 <p align="center">
-    <i>🚀 Aprendendo, desenvolvendo e evoluindo todos os dias.</i>
+  <sub>Construindo soluções práticas e evoluindo continuamente em software e segurança.</sub>
 </p>
