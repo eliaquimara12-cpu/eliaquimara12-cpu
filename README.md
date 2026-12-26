@@ -1,129 +1,93 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,100:00b37e
-<h1 align="center">Olá! 👋 Eu sou Eliaquim</h1>
 
-<h3 align="center">
-  💻 Desenvolvedor em formação | Tecnologia e Inovação
-</h3>
+# 👨🏻‍💻 Eliaquim
 
-<p align="center">
-  Estudante de Técnico em Desenvolvimento de Sistemas,
-  apaixonado por programação, tecnologia e segurança da informação.
-</p>
+**`Estudante de Desenvolvimento de Sistemas | Desenvolvedor em formação`**
 
----
+Olá! Meu nome é Eliaquim. Sou estudante de Técnico em Desenvolvimento de Sistemas, apaixonado por tecnologia, programação e inovação.
 
-## 👨‍💻 Sobre mim
-
-- 🎓 Estudante de Desenvolvimento de Sistemas.
-- 💻 Interessado em desenvolvimento de software.
-- 🔐 Explorando o universo da Cybersecurity.
-- 🚀 Desenvolvendo projetos para aprimorar minhas habilidades.
-- 📚 Sempre aprendendo novas tecnologias.
-
-## 🛠️ Tecnologias e ferramentas
+Tenho interesse em desenvolvimento de software, desenvolvimento web e cibersegurança. Atualmente, estou aprimorando minhas habilidades e desenvolvendo projetos práticos para construir meu portfólio.
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,js,html,css,mysql,git,github,vscode&theme=dark" />
-</p>
-
-## 📚 Atualmente estudando
-
-- Desenvolvimento de Software
-- Java e JavaScript
-- Desenvolvimento Web
-- Banco de Dados
-- Cybersecurity
-- Segurança da Informação
-
-## 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=github_dark"/>
-</p>
-
-## 🔥 Sequência de contribuições
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=github-dark-blue&hide_border=true" />
-</p>
-
-## 🎯 Objetivos
-
-- Construir projetos reais.
-- Evoluir como desenvolvedor.
-- Aprimorar conhecimentos em segurança da informação.
-- Construir um portfólio sólido.
-
----
-
-<p align="center">
-  <i>Transformando conhecimento em código. 🚀</i>
-</p>
-&height=220&text=ELIAQUIM&fontSize=60&fontColor=00ff9c&animation=twinkling&desc=%3C%20Dev%20em%20constru%C3%A7%C3%A3o%20%2F%3E&descAlignY=72&descSize=18" alt="Eliaquim, dev em construção" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=900&color=00FF9C&center=true&vCenter=true&width=600&lines=%24+whoami;%3E+Estudante+de+Desenvolvimento+de+Sistemas;%3E+Java+%7C+JavaScript+%7C+Python;%3E+Curioso+por+Ciberseguran%C3%A7a+%F0%9F%94%90" alt="Terminal animado" />
+    <a href="https://github.com/SEU_USUARIO?tab=followers">
+        <img
+            alt="Seguidores"
+            title="Seguidores GitHub"
+            src="https://custom-icon-badges.demolab.com/github/followers/SEU_USUARIO?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
+        />
+    </a>
+    <a href="https://github.com/SEU_USUARIO?tab=repositories&sort=stargazers">
+        <img
+            alt="Estrelas"
+            title="Estrelas GitHub"
+            src="https://custom-icon-badges.demolab.com/github/stars/SEU_USUARIO?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=Estrelas"
+        />
+    </a>
+    <img
+        alt="Status"
+        title="Status atual"
+        src="https://img.shields.io/badge/Status-Estudando%20e%20Desenvolvendo-brightgreen?style=for-the-badge"
+    />
 </p>
 
 ---
 
-## 🖥️ `$ cat sobre_mim.py`
+### 🛠️ Linguagens e Tecnologias
 
-```python
-eliaquim = {
-    "formacao": "Desenvolvimento de Sistemas",
-    "linguagens": ["Java", "JavaScript", "Python"],
-    "web_e_dados": ["HTML", "CSS", "MySQL"],
-    "estudando": ["Engenharia de Software", "Cibersegurança"],
-    "objetivo": "Construir projetos reais e um portfólio forte",
-}
-```
-
-## ⚙️ `$ ls tecnologias/`
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,python,html,css,mysql,git,github,vscode&perline=5&theme=dark" alt="Java, JavaScript, Python, HTML, CSS, MySQL, Git, GitHub e VS Code" />
+<p align="left">
+    <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" title="Java"/>
+    <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript"/>
+    <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" title="HTML5"/>
+    <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" title="CSS3"/>
+    <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL"/>
+    <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git"/>
+    <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" title="GitHub"/>
 </p>
 
-## 📂 `$ ls projetos/`
+---
 
-| 📌 Projeto | O que faz | Feito com |
-|---|---|---|
-| [Nome do projeto](https://github.com/SEU_USUARIO/repositorio) | Descrição em uma frase | Python |
-| [Outro projeto](https://github.com/SEU_USUARIO/repositorio-2) | Descrição em uma frase | Java, MySQL |
+### 📚 Atualmente estudando
 
-## 📈 `$ git status`
+- 💻 Desenvolvimento de Software
+- 🌐 Desenvolvimento Web
+- ☕ Java e JavaScript
+- 🗄️ Banco de Dados e MySQL
+- 🔐 Cybersecurity
+- 🛡️ Segurança da Informação
+
+---
+
+### 🚀 Projetos
+
+Estou trabalhando na construção do meu portfólio, desenvolvendo projetos para colocar em prática meus conhecimentos em programação.
+
+---
+
+### 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SEU_USUARIO&theme=tokyonight" alt="Resumo do perfil" />
+    <img
+        height="180"
+        src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br"
+        alt="Estatísticas GitHub"
+    />
+    <img
+        height="180"
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8"
+        alt="Linguagens mais utilizadas"
+    />
 </p>
 
+### 🔥 Sequência de contribuições
+
 <p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SEU_USUARIO&theme=tokyonight" alt="Estatísticas" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SEU_USUARIO&theme=tokyonight" alt="Linguagens por repositório" />
+    <img
+        src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight&hide_border=true&locale=pt_BR"
+        alt="GitHub Streak"
+    />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
-</p>
-
-## 🐍 `$ ./snake.sh`
+---
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/snake.svg" alt="Cobrinha das contribuições" />
-</p>
-
-## 📬 `$ contato`
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/SEU_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-00b37e?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:eliaquim.ara12@gmail.com"><img src="https://img.shields.io/badge/E--mail-00b37e?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-  <img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&label=Visitas&color=00b37e&style=for-the-badge" alt="Visitas" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00b37e&height=120&section=footer" alt="Rodapé" />
+    <i>🚀 Aprendendo, desenvolvendo e evoluindo todos os dias.</i>
 </p>
